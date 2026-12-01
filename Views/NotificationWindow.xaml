@@ -1,0 +1,99 @@
+<Window
+    x:Class="GrayKeeper.Views.NotificationWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:svgc="http://sharpvectors.codeplex.com/svgc/"
+    Title="GrayKeeper"
+    Width="420"
+    Height="210"
+    Background="#0C0C0C"
+    KeyDown="Window_KeyDown"
+    ResizeMode="NoResize"
+    ShowInTaskbar="False"
+    WindowStartupLocation="CenterOwner"
+    WindowStyle="None">
+
+    <Border
+        Background="#0C0C0C"
+        BorderBrush="#1F1F1F"
+        BorderThickness="1">
+
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="40" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <!--  HEADER  -->
+            <Border
+                Grid.Row="0"
+                Background="#000000"
+                MouseLeftButtonDown="Header_MouseLeftButtonDown">
+
+                <Button
+                    Width="40"
+                    Height="40"
+                    HorizontalAlignment="Right"
+                    Click="CloseButton_Click"
+                    Cursor="Hand"
+                    Style="{StaticResource CloseButtonStyle}">
+
+                    <Path
+                        Width="10"
+                        Height="10"
+                        Data="M 1,1 L 9,9 M 9,1 L 1,9"
+                        SnapsToDevicePixels="True"
+                        Stretch="Uniform"
+                        Stroke="#FFFFFF"
+                        StrokeEndLineCap="Round"
+                        StrokeStartLineCap="Round"
+                        StrokeThickness="1.5" />
+                </Button>
+            </Border>
+
+            <!--  ОСНОВНАЯ ЧАСТЬ  -->
+            <Grid
+                Grid.Row="1"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center">
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="85" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <!--  LOGO  -->
+                <svgc:SvgViewbox
+                    Grid.Column="0"
+                    Width="64"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    Source="/Assets/App.svg"
+                    Stretch="Uniform" />
+
+                <!--  ТЕКСТ И КНОПКА  -->
+                <StackPanel Grid.Column="1" VerticalAlignment="Center">
+
+                    <TextBlock
+                        x:Name="TitleText"
+                        Margin="0,0,0,6"
+                        FontFamily="Manrope"
+                        FontSize="18"
+                        FontWeight="Medium"
+                        Foreground="#BABABA"
+                        Text="" />
+
+                    <TextBlock
+                        x:Name="MessageText"
+                        FontFamily="Manrope"
+                        FontSize="13"
+                        FontWeight="Regular"
+                        Foreground="#8C8C8C"
+                        Text=""
+                        TextWrapping="Wrap" />
+
+                </StackPanel>
+            </Grid>
+        </Grid>
+    </Border>
+</Window>

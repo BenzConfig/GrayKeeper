@@ -1,0 +1,11 @@
+<UserControl
+    x:Class="GrayKeeper.Controls.RollingNumberTextBlock"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <StackPanel
+        x:Name="DigitsPanel"
+        VerticalAlignment="Center"
+        Orientation="Horizontal" />
+
+</UserControl>

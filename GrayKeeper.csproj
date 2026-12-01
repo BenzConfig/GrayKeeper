@@ -1,0 +1,38 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup Condition="'$(Configuration)'=='Release'">
+	<UseWPF>true</UseWPF>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041</TargetFramework>
+	<ApplicationIcon>Assets\App.ico</ApplicationIcon>
+	<SelfContained>true</SelfContained>
+	<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+	<Nullable>enable</Nullable>
+	<ImplicitUsings>enable</ImplicitUsings>
+	<DebugType>none</DebugType>
+	<DebugSymbols>false</DebugSymbols>
+	<InvariantGlobalization>false</InvariantGlobalization>
+	<SatelliteResourceLanguages>ru;en</SatelliteResourceLanguages>
+	<Version>1.0.2</Version>
+	<FileVersion>1.0.2.0</FileVersion>
+	<AssemblyName>GrayKeeper</AssemblyName>
+	<AssemblyTitle>GrayKeeper</AssemblyTitle>
+	<AssemblyProduct>GrayKeeper</AssemblyProduct>
+	<AssemblyCompany>NRG</AssemblyCompany>
+	<Copyright>© 2026 NRG'S. All rights reserved.</Copyright>
+  </PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="ClosedXML" Version="0.105.1" />
+		<PackageReference Include="LiveChartsCore.SkiaSharpView.WPF" Version="2.0.5" />
+		<PackageReference Include="MaterialDesignColors" Version="5.3.2" />
+		<PackageReference Include="MaterialDesignThemes" Version="5.3.2" />
+		<PackageReference Include="SharpVectors.Wpf" Version="1.8.6" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Resource Include="Assets\App.ico" />
+		<Resource Include="Assets\**\*.svg" />
+	</ItemGroup>
+
+</Project>
